@@ -36,7 +36,7 @@
 }
 
 #let return_nth_bit(val: int, n: int) = {
-  (int)(mod(val: val, mod: pow(val: 2, pow: BIT_LEN - n)) / pow(val: 2, pow: n))
+  (int)(mod(val: val, mod: pow(val: 2, pow: n + 1)) / pow(val: 2, pow: n))
 }
 
 #let toBinary(val: int, bit_len: int) = {
